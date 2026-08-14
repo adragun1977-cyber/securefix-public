@@ -1,0 +1,113 @@
+{
+  "schema": "1",
+  "audit_run_id": "audit_0c050297b97e882e",
+  "submission_id": "trial-chi-pg",
+  "algorithm": "sha256",
+  "created_at": "2026-08-03T09:10:52Z",
+  "artifacts": [
+    {
+      "path": "acceptance_criteria.json",
+      "media_type": "application/json",
+      "size_bytes": 504,
+      "sha256": "af07be0b05f785f7f1e1803f7f4eef8fffc444bd62c5803c676226bdc544e4d6",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "environment.json",
+      "media_type": "application/json",
+      "size_bytes": 211,
+      "sha256": "ac3426e2a9ff41e4c8060e86bbfe603cdcaf792242f7100428d4dd6912bf7667",
+      "required": false,
+      "role": "sidecar"
+    },
+    {
+      "path": "evidence/govulncheck.json",
+      "media_type": "application/json",
+      "size_bytes": 8016,
+      "sha256": "f87ad2be21c574040b59737d9816602483cd741da42fdaf8f8d5a885f80da6eb",
+      "required": true,
+      "role": "raw_evidence"
+    },
+    {
+      "path": "evidence/test.log",
+      "media_type": "text/plain",
+      "size_bytes": 3946,
+      "sha256": "175e2c9f7bf18e795650f8a5f876d68dec9c318efdd42c2024c1497a83d4d966",
+      "required": true,
+      "role": "raw_evidence"
+    },
+    {
+      "path": "result.es.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 73764,
+      "sha256": "19df10c624b8b0c447918e35eb9b8bf7c320c0c8595a4d130f8810fad4c87d64",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "result.json",
+      "media_type": "application/json",
+      "size_bytes": 19841,
+      "sha256": "babb9e98865fff9f248e3e0b7f461279e863149f23163530e79c6fdf55610086",
+      "required": true,
+      "role": "audit_record"
+    },
+    {
+      "path": "result.md",
+      "media_type": "text/markdown",
+      "size_bytes": 5948,
+      "sha256": "707dd97773b2a7ad269263e82dde960af74bb39518c846d7d1f6f47372ab75c3",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "result.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 72074,
+      "sha256": "b21b92b6557c7b19e57b8c8442eeef94245263af65319d367733108fa39fb3d4",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "result.ru.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 89958,
+      "sha256": "ace7a4ae54a4b4f80c355eddd4ed177f9afe5c67a68cff995be1c7f68d35b5d0",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "review.json",
+      "media_type": "application/json",
+      "size_bytes": 38,
+      "sha256": "fc8a2499155126b19dd6b92d9afed452a762f807dd535d093e9134172107a04c",
+      "required": false,
+      "role": "sidecar"
+    },
+    {
+      "path": "sbom.cdx.json",
+      "media_type": "application/json",
+      "size_bytes": 911,
+      "sha256": "b81c0e6dcd0e6b320fb65f0e707d933b75be18243093c02476df682648ca0f2b",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "scanner_versions.json",
+      "media_type": "application/json",
+      "size_bytes": 194,
+      "sha256": "6cdda5f6fb6a95065a6d40b99658c52453af58759a658f1c40e8c79a537052b9",
+      "required": true,
+      "role": "sidecar"
+    },
+    {
+      "path": "отчёт.md",
+      "media_type": "text/markdown",
+      "size_bytes": 6832,
+      "sha256": "f6a11e773afe0419940fed6194f036d679f7355be4b3f681b594cdee57315e4e",
+      "required": false,
+      "role": "report"
+    }
+  ]
+}

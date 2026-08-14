@@ -1,0 +1,154 @@
+{
+  "schema": "1",
+  "audit_run_id": "audit_ea2db29723debb69",
+  "code_fingerprint": "sha256:88531c1ddb8717535a19ef3a8e28e495522d1b9903b03c4e0834b490323844a4",
+  "submission_id": "example-good",
+  "algorithm": "sha256",
+  "created_at": "2026-08-03T09:10:47Z",
+  "artifacts": [
+    {
+      "path": "acceptance_criteria.json",
+      "media_type": "application/json",
+      "size_bytes": 575,
+      "sha256": "fb729df15cc36393015a0919fd5747bb614ec72921d37b505b3cbf6fee574a25",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "environment.json",
+      "media_type": "application/json",
+      "size_bytes": 233,
+      "sha256": "894845caa3d6f4ec61bcc2c7ff9f02a35730afe2ba99a9b33da8b355351b556a",
+      "required": false,
+      "role": "sidecar"
+    },
+    {
+      "path": "evidence/govulncheck.json",
+      "media_type": "application/json",
+      "size_bytes": 8016,
+      "sha256": "fea028c4f41762f6aa053b7cac8214cfe5dcff4029eed04c596c659418b5ea1f",
+      "required": true,
+      "role": "raw_evidence"
+    },
+    {
+      "path": "evidence/run.log",
+      "media_type": "text/plain",
+      "size_bytes": 14,
+      "sha256": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31",
+      "required": true,
+      "role": "raw_evidence"
+    },
+    {
+      "path": "evidence/test.log",
+      "media_type": "text/plain",
+      "size_bytes": 25,
+      "sha256": "58c3b1603f6039e0011660e1d9e6518c7d36976cc51902fb945729e1268c07fc",
+      "required": true,
+      "role": "raw_evidence"
+    },
+    {
+      "path": "go.mod",
+      "media_type": "application/octet-stream",
+      "size_bytes": 29,
+      "sha256": "0fbb92e07a319bceb889bb428cb6ffb3f9c9371a55ec9b537c69a1ffbd89e263",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "main.go",
+      "media_type": "application/octet-stream",
+      "size_bytes": 115,
+      "sha256": "3f4fb444c130f539e93543473bd01d4a81df04f6ed8077d3efbdf4b626a6f70c",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "main_test.go",
+      "media_type": "application/octet-stream",
+      "size_bytes": 131,
+      "sha256": "f30d842ecf80872780d0f94d10bc2246121a0bf9a7ecacf3f6b6e8fbd9f19c0f",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "manifest.json",
+      "media_type": "application/json",
+      "size_bytes": 251,
+      "sha256": "0f62e20f0dead647c11d4db9a7920038e63a5dc42f7ff6ab3df69ffdeef4ad19",
+      "required": false,
+      "role": "sidecar"
+    },
+    {
+      "path": "result.es.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 69014,
+      "sha256": "39218cbdc0f394fdf9118de230b80b26f3041ee6fec0aa45e30efcdd2cdc2e77",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "result.json",
+      "media_type": "application/json",
+      "size_bytes": 10012,
+      "sha256": "cb084d3f0bd269298ef3fd33d48f54a7692b912d85cd7b20dd3fdba0d51402e0",
+      "required": true,
+      "role": "audit_record"
+    },
+    {
+      "path": "result.md",
+      "media_type": "text/markdown",
+      "size_bytes": 1717,
+      "sha256": "2dbff492f0e05a2c970974ea5eb1a8b246738c13fa5388633c3a731ec01551f9",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "result.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 64693,
+      "sha256": "d5e8717990c99f99979872d20c8e350c8be3f9fc109875b899c233d4546047a7",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "result.ru.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 80940,
+      "sha256": "b0ce9b501d094907f80d6f175830851b3f9dfe94ae457f6d3ab29ff61b2bfd9a",
+      "required": false,
+      "role": "report"
+    },
+    {
+      "path": "review.json",
+      "media_type": "application/json",
+      "size_bytes": 38,
+      "sha256": "fc8a2499155126b19dd6b92d9afed452a762f807dd535d093e9134172107a04c",
+      "required": false,
+      "role": "sidecar"
+    },
+    {
+      "path": "sbom.cdx.json",
+      "media_type": "application/json",
+      "size_bytes": 973,
+      "sha256": "879af603b471886089486db47ac3a4cb5858ed26ebc3a3223cb5b7259ac0d41c",
+      "required": false,
+      "role": "artifact"
+    },
+    {
+      "path": "scanner_versions.json",
+      "media_type": "application/json",
+      "size_bytes": 200,
+      "sha256": "ec8994d5f952fea67ae5a18c98fb0ee5a978714cb6212a61da427c2715aae57e",
+      "required": true,
+      "role": "sidecar"
+    },
+    {
+      "path": "отчёт.md",
+      "media_type": "text/markdown",
+      "size_bytes": 2436,
+      "sha256": "291b1e8cd645536b69169f0eeb649b87a587177aeb1e51271d81975e6bcee75c",
+      "required": false,
+      "role": "report"
+    }
+  ]
+}

@@ -1,24 +1,29 @@
 # Sample Evidence Bundles
 
-Product 2.0 В· pilot candidate В· **Go demo fixtures** В· not paying-client deliveries.  
+Product 2.0 - pilot candidate - **Go demo fixtures** - not paying-client deliveries.  
 Same Bundle schema as Python / JavaScript operator contour.
 
-## Files
+## Browse without unpacking
+
+| Folder | Intent |
+|--------|--------|
+| [`clean-bundle/`](clean-bundle/) | Passed - 0 findings - `result.json` + `report.pdf` |
+| [`mid-findings/`](mid-findings/) | Failed - intentional finding(s) |
+| [`heavy-findings/`](heavy-findings/) | Failed - multiple findings |
+
+## Full sealed ZIPs
 
 | File | Description |
 |------|-------------|
-| `sample-bundle-clean.zip` | Passed demo В· 0 findings В· fixture |
-| `sample-bundle-mid.zip` | Failed demo В· intentional finding(s) В· fixture |
-| `sample-bundle-heavy.zip` | Failed demo В· multiple findings В· fixture |
+| `sample-bundle-clean.zip` | Full clean pack |
+| `sample-bundle-mid.zip` | Full mid pack |
+| `sample-bundle-heavy.zip` | Full heavy pack |
 | `sample-evidence-bundle.zip` | Combined / site sample pack (when present) |
 | `sample-report.pdf` | Sample Trust Summary style PDF (when present) |
-| `README.txt` | Bundle contents legend |
-
-If a ZIP is missing in a shallow clone, download from https://securefix.pro/samples.html
 
 ## Verify
 
-1. Unpack a ZIP  
+1. Open a browse folder or unpack a ZIP  
 2. https://securefix.pro/verify.html  
 3. Or `securefix verify --dir <folder>` when you have the CLI  
 

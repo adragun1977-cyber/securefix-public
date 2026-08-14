@@ -1,0 +1,9 @@
+{
+  "product": "0.2.0-phase1-alpha",
+  "go": "go version go1.26.3 windows/amd64",
+  "pinned_tools": {
+    "gosec": "v2.22.2",
+    "govulncheck": "v1.3.0"
+  },
+  "recorded_at": "2026-08-03T09:10:47Z"
+}

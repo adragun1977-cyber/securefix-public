@@ -1,0 +1,127 @@
+{
+  "validation_schema": "1.0",
+  "validator_version": "0.2.1-integrity",
+  "algorithm": "sha256",
+  "valid": true,
+  "schema": "1",
+  "validated_at": "2026-08-03T09:10:47Z",
+  "audit_run_id": "audit_ea2db29723debb69",
+  "code_fingerprint": "sha256:88531c1ddb8717535a19ef3a8e28e495522d1b9903b03c4e0834b490323844a4",
+  "checks": {
+    "artifact_hashes_match": true,
+    "code_fingerprint_consistency": true,
+    "required_files_present": true,
+    "result_schema": true,
+    "run_id_consistency": true
+  },
+  "artifacts": [
+    {
+      "path": "acceptance_criteria.json",
+      "expected_sha256": "fb729df15cc36393015a0919fd5747bb614ec72921d37b505b3cbf6fee574a25",
+      "actual_sha256": "fb729df15cc36393015a0919fd5747bb614ec72921d37b505b3cbf6fee574a25",
+      "valid": true
+    },
+    {
+      "path": "environment.json",
+      "expected_sha256": "894845caa3d6f4ec61bcc2c7ff9f02a35730afe2ba99a9b33da8b355351b556a",
+      "actual_sha256": "894845caa3d6f4ec61bcc2c7ff9f02a35730afe2ba99a9b33da8b355351b556a",
+      "valid": true
+    },
+    {
+      "path": "evidence/govulncheck.json",
+      "expected_sha256": "fea028c4f41762f6aa053b7cac8214cfe5dcff4029eed04c596c659418b5ea1f",
+      "actual_sha256": "fea028c4f41762f6aa053b7cac8214cfe5dcff4029eed04c596c659418b5ea1f",
+      "valid": true
+    },
+    {
+      "path": "evidence/run.log",
+      "expected_sha256": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31",
+      "actual_sha256": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31",
+      "valid": true
+    },
+    {
+      "path": "evidence/test.log",
+      "expected_sha256": "58c3b1603f6039e0011660e1d9e6518c7d36976cc51902fb945729e1268c07fc",
+      "actual_sha256": "58c3b1603f6039e0011660e1d9e6518c7d36976cc51902fb945729e1268c07fc",
+      "valid": true
+    },
+    {
+      "path": "go.mod",
+      "expected_sha256": "0fbb92e07a319bceb889bb428cb6ffb3f9c9371a55ec9b537c69a1ffbd89e263",
+      "actual_sha256": "0fbb92e07a319bceb889bb428cb6ffb3f9c9371a55ec9b537c69a1ffbd89e263",
+      "valid": true
+    },
+    {
+      "path": "main.go",
+      "expected_sha256": "3f4fb444c130f539e93543473bd01d4a81df04f6ed8077d3efbdf4b626a6f70c",
+      "actual_sha256": "3f4fb444c130f539e93543473bd01d4a81df04f6ed8077d3efbdf4b626a6f70c",
+      "valid": true
+    },
+    {
+      "path": "main_test.go",
+      "expected_sha256": "f30d842ecf80872780d0f94d10bc2246121a0bf9a7ecacf3f6b6e8fbd9f19c0f",
+      "actual_sha256": "f30d842ecf80872780d0f94d10bc2246121a0bf9a7ecacf3f6b6e8fbd9f19c0f",
+      "valid": true
+    },
+    {
+      "path": "manifest.json",
+      "expected_sha256": "0f62e20f0dead647c11d4db9a7920038e63a5dc42f7ff6ab3df69ffdeef4ad19",
+      "actual_sha256": "0f62e20f0dead647c11d4db9a7920038e63a5dc42f7ff6ab3df69ffdeef4ad19",
+      "valid": true
+    },
+    {
+      "path": "result.es.pdf",
+      "expected_sha256": "39218cbdc0f394fdf9118de230b80b26f3041ee6fec0aa45e30efcdd2cdc2e77",
+      "actual_sha256": "39218cbdc0f394fdf9118de230b80b26f3041ee6fec0aa45e30efcdd2cdc2e77",
+      "valid": true
+    },
+    {
+      "path": "result.json",
+      "expected_sha256": "cb084d3f0bd269298ef3fd33d48f54a7692b912d85cd7b20dd3fdba0d51402e0",
+      "actual_sha256": "cb084d3f0bd269298ef3fd33d48f54a7692b912d85cd7b20dd3fdba0d51402e0",
+      "valid": true
+    },
+    {
+      "path": "result.md",
+      "expected_sha256": "2dbff492f0e05a2c970974ea5eb1a8b246738c13fa5388633c3a731ec01551f9",
+      "actual_sha256": "2dbff492f0e05a2c970974ea5eb1a8b246738c13fa5388633c3a731ec01551f9",
+      "valid": true
+    },
+    {
+      "path": "result.pdf",
+      "expected_sha256": "d5e8717990c99f99979872d20c8e350c8be3f9fc109875b899c233d4546047a7",
+      "actual_sha256": "d5e8717990c99f99979872d20c8e350c8be3f9fc109875b899c233d4546047a7",
+      "valid": true
+    },
+    {
+      "path": "result.ru.pdf",
+      "expected_sha256": "b0ce9b501d094907f80d6f175830851b3f9dfe94ae457f6d3ab29ff61b2bfd9a",
+      "actual_sha256": "b0ce9b501d094907f80d6f175830851b3f9dfe94ae457f6d3ab29ff61b2bfd9a",
+      "valid": true
+    },
+    {
+      "path": "review.json",
+      "expected_sha256": "fc8a2499155126b19dd6b92d9afed452a762f807dd535d093e9134172107a04c",
+      "actual_sha256": "fc8a2499155126b19dd6b92d9afed452a762f807dd535d093e9134172107a04c",
+      "valid": true
+    },
+    {
+      "path": "sbom.cdx.json",
+      "expected_sha256": "879af603b471886089486db47ac3a4cb5858ed26ebc3a3223cb5b7259ac0d41c",
+      "actual_sha256": "879af603b471886089486db47ac3a4cb5858ed26ebc3a3223cb5b7259ac0d41c",
+      "valid": true
+    },
+    {
+      "path": "scanner_versions.json",
+      "expected_sha256": "ec8994d5f952fea67ae5a18c98fb0ee5a978714cb6212a61da427c2715aae57e",
+      "actual_sha256": "ec8994d5f952fea67ae5a18c98fb0ee5a978714cb6212a61da427c2715aae57e",
+      "valid": true
+    },
+    {
+      "path": "отчёт.md",
+      "expected_sha256": "291b1e8cd645536b69169f0eeb649b87a587177aeb1e51271d81975e6bcee75c",
+      "actual_sha256": "291b1e8cd645536b69169f0eeb649b87a587177aeb1e51271d81975e6bcee75c",
+      "valid": true
+    }
+  ]
+}
