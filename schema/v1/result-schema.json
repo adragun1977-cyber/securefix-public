@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://securefix.pro/schema/v1/result-schema.json",
+  "title": "SecureFix result.json schema v1",
+  "description": "Public contract for SecureFix Evidence Bundle machine record (Product 2.0 pilot candidate). Not a compliance standard. Hashes validate pack integrity after seal; they are not cryptographic attestation of who pressed Run.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema",
+    "audit_run_id",
+    "policy_pack",
+    "report_locale",
+    "product_version",
+    "language",
+    "status",
+    "summary",
+    "duration_sec",
+    "audited_at",
+    "exit_codes",
+    "findings"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "1",
+      "description": "Breaking changes bump this version string."
+    },
+    "audit_run_id": { "type": "string", "minLength": 1 },
+    "submission_id": { "type": "string" },
+    "tenant_id": { "type": "string" },
+    "correlation_id": { "type": "string" },
+    "code_fingerprint": {
+      "type": "string",
+      "description": "Typically sha256:<hex> of audited sources when set."
+    },
+    "policy_pack": {
+      "type": "string",
+      "description": "Technical rule profile (e.g. baseline). Not a certification claim."
+    },
+    "report_locale": {
+      "type": "string",
+      "enum": ["en", "ru", "es"]
+    },
+    "product_version": { "type": "string" },
+    "language": {
+      "type": "string",
+      "enum": ["go", "python", "javascript"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["passed", "failed", "issues_found"]
+    },
+    "audit_score": {
+      "type": "string",
+      "enum": ["low_risk", "medium_risk", "high_risk"],
+      "description": "Legacy alias of finding_severity_summary when present."
+    },
+    "finding_severity_summary": {
+      "type": "string",
+      "enum": ["low_risk", "medium_risk", "high_risk"]
+    },
+    "summary": { "type": "string" },
+    "duration_sec": { "type": "number", "minimum": 0 },
+    "audited_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "requested_mode": { "type": "string" },
+    "effective_mode": { "type": "string" },
+    "termination_reason": { "type": "string" },
+    "completed_stages": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "skipped_stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["stage", "reason"],
+        "properties": {
+          "stage": { "type": "string" },
+          "reason": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "exit_codes": {
+      "type": "object",
+      "description": "Stage name to exit code. null means skipped.",
+      "additionalProperties": {
+        "type": ["integer", "null"]
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/finding" }
+    },
+    "fix_snippets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/fix_snippet" }
+    },
+    "logs": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "provenance": { "$ref": "#/$defs/provenance" }
+  },
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "required": ["id", "category", "title", "severity"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string" },
+        "category": {
+          "type": "string",
+          "enum": ["security", "compliance", "modernization"]
+        },
+        "title": { "type": "string" },
+        "severity": {
+          "type": "string",
+          "enum": ["critical", "high", "medium", "low", "info"]
+        },
+        "rule_id": { "type": "string" },
+        "message": { "type": "string" },
+        "file": { "type": "string" },
+        "line_start": { "type": "integer" },
+        "line_end": { "type": "integer" },
+        "column_start": { "type": "integer" },
+        "cwe": { "type": "string" },
+        "evidence": { "type": "string" },
+        "recommendation": { "type": "string" },
+        "source": { "type": "string" },
+        "regulation_ref": { "type": "string" },
+        "legacy_pattern": { "type": "string" },
+        "fix_available": { "type": "boolean" },
+        "raw_evidence_ref": { "type": "string" },
+        "finding_fingerprint": { "type": "string" },
+        "review_status": { "type": "string" },
+        "review_note": { "type": "string" },
+        "review_scope": { "type": "string" },
+        "reviewed_by": { "type": "string" },
+        "reviewed_at": { "type": "string" }
+      }
+    },
+    "fix_snippet": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "finding_id": { "type": "string" },
+        "file": { "type": "string" },
+        "line_start": { "type": "integer" },
+        "line_end": { "type": "integer" },
+        "language": { "type": "string" },
+        "replacement": { "type": "string" },
+        "diff": { "type": "string" },
+        "validated": { "type": "boolean" },
+        "optimized": { "type": "boolean" },
+        "explanation": { "type": "string" }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "git_commit": { "type": "string" },
+        "git_branch": { "type": "string" },
+        "git_working_tree": {
+          "type": "string",
+          "enum": ["clean", "dirty", "unavailable"]
+        },
+        "git_capture": {
+          "type": "string",
+          "enum": ["live", "manifest", "none"]
+        },
+        "audited_by": {
+          "type": "string",
+          "description": "Operator label вЂ” not attestation."
+        },
+        "config_hash": { "type": "string" },
+        "excluded_paths": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "scope_root": { "type": "string" },
+        "scope_kind": { "type": "string" }
+      }
+    }
+  }
+}

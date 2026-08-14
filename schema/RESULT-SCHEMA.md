@@ -3,6 +3,7 @@
 Stable contract for SecureFix CLI / GUI / Evidence Bundle consumers.
 
 **Schema version:** `"1"`  
+**JSON Schema:** [`v1/result-schema.json`](v1/result-schema.json)  
 **Product line:** Product 2.0 · pilot candidate (`2.0.0-pilot-candidate`)  
 **Languages:** `go` | `python` | `javascript` (same schema). Public samples often `go`.
 
