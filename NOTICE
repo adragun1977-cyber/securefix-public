@@ -1,0 +1,8 @@
+﻿SecureFix public materials
+Copyright 2026 Dragun Aleksandr
+
+This NOTICE applies only to the contents of the securefix-public repository
+(schema documentation, sample Evidence Bundle fixtures, sample PDF, and docs).
+
+The SecureFix product source code (CLI, GUI, scanners, private deliveries)
+is not included in this repository and is not licensed under Apache License 2.0.
