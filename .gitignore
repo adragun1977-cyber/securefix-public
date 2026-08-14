@@ -1,0 +1,9 @@
+# SecureFix public showcase
+
+Ignore OS junk; keep samples and docs only.
+
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
+.idea/
