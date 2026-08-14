@@ -374,6 +374,36 @@ if (Test-Path $sitePdf) {
     Write-Host "Refreshed samples/sample-report.pdf from site tree"
 }
 
+# Browseable sample folders from ZIPs (result.json + PDF)
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+function Expand-BrowseBundle([string]$ZipName, [string]$DestName) {
+    $samplesDir = Join-Path $Root "samples"
+    $zipPath = Join-Path $samplesDir $ZipName
+    if (-not (Test-Path $zipPath)) {
+        Write-Warning "Skip browse extract: missing $ZipName"
+        return
+    }
+    $dest = Join-Path $samplesDir $DestName
+    $tmp = Join-Path $samplesDir ("_extract_" + $DestName)
+    if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
+    if (-not (Test-Path $dest)) { New-Item -ItemType Directory -Path $dest | Out-Null }
+    [IO.Compression.ZipFile]::ExtractToDirectory($zipPath, $tmp)
+    $extractRoot = $tmp
+    $kids = @(Get-ChildItem $tmp)
+    if ($kids.Count -eq 1 -and $kids[0].PSIsContainer) { $extractRoot = $kids[0].FullName }
+    foreach ($name in @("result.json", "result.pdf", "result.md", "validation.json", "bundle_manifest.json", "scanner_versions.json")) {
+        $src = Get-ChildItem -Path $extractRoot -Recurse -Filter $name -File -ErrorAction SilentlyContinue | Select-Object -First 1
+        if ($src) { Copy-Item $src.FullName (Join-Path $dest $name) -Force }
+    }
+    $pdf = Join-Path $dest "result.pdf"
+    if (Test-Path $pdf) { Copy-Item $pdf (Join-Path $dest "report.pdf") -Force }
+    Remove-Item $tmp -Recurse -Force
+    Write-Host "Browse folder refreshed: samples/$DestName"
+}
+Expand-BrowseBundle "sample-bundle-clean.zip" "clean-bundle"
+Expand-BrowseBundle "sample-bundle-mid.zip" "mid-findings"
+Expand-BrowseBundle "sample-bundle-heavy.zip" "heavy-findings"
+
 Write-Host "==> Showcase files written"
 Get-ChildItem -Recurse -File schema, samples\README.md, README.md |
     Where-Object { $_.FullName -notmatch '\\.git\\' } |
