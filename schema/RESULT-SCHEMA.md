@@ -22,7 +22,10 @@ Not a compliance standard. Demo fixtures only when shipped as samples.
 | `policy_pack` | string | yes | Technical rule profile (e.g. `baseline`) — **not** a certification claim |
 | `report_locale` | string | yes | `en` \| `ru` \| `es` |
 | `product_version` | string | yes | SecureFix product version string |
-| `language` | string | yes | `go` \| `python` \| `javascript` |
+| `language` | string | yes | `go` \| `python` \| `javascript` (dominant in mixed runs) |
+| `languages` | string[] | no | Mixed delivery contour list |
+| `run_kind` | string | no | `single` \| `mixed_delivery` |
+| `language_scopes` | array | no | Per-language scope in mixed runs |
 | `status` | string | yes | `passed` \| `failed` \| `issues_found` |
 | `audit_score` | string | no | `low_risk` \| `medium_risk` \| `high_risk` |
 | `summary` | string | yes | Executive summary |
@@ -59,6 +62,7 @@ Not a compliance standard. Demo fixtures only when shipped as samples.
 | `evidence` | string | no |
 | `recommendation` | string | no |
 | `source` | string | no — typically `tool` |
+| `language` | string | no — `go` \| `python` \| `javascript` (set in mixed delivery) |
 | `fix_available` | bool | no |
 
 ## Bundle companions

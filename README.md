@@ -56,7 +56,13 @@ SecureFix is designed so vendor and customer can share **one sealed pack** outsi
 | `samples/heavy-findings/` + `sample-bundle-heavy.zip` | Failed demo, multiple findings |
 | `sample-report.pdf` | Sample Trust Summary style PDF |
 
-Public fixtures are **Go**. Python / JavaScript use the **same** Bundle schema in the operator contour.
+Public fixtures are **Go**. Python / JavaScript and **mixed delivery** (one pack for multi-stack handoffs in the operator contour) use the **same** Bundle schema.
+
+---
+
+## Mixed delivery
+
+When one bounded handoff contains **more than one stack** in the operator contour (Go + Python + JavaScript), SecureFix can seal **one** acceptance pack — autodetect, operator-confirmed languages, same `result.json` schema v1. Not a universal polyglot engine.
 
 ---
 

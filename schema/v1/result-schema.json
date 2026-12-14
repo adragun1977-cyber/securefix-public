@@ -44,7 +44,26 @@
     "product_version": { "type": "string" },
     "language": {
       "type": "string",
-      "enum": ["go", "python", "javascript"]
+      "enum": ["go", "python", "javascript"],
+      "description": "Dominant contour language. In mixed_delivery runs this is the dominant language (often go); public samples often go."
+    },
+    "languages": {
+      "type": "array",
+      "description": "Mixed delivery: ordered operator-contour languages in this pack. Additive; schema remains \"1\".",
+      "items": {
+        "type": "string",
+        "enum": ["go", "python", "javascript"]
+      }
+    },
+    "run_kind": {
+      "type": "string",
+      "enum": ["single", "mixed_delivery"],
+      "description": "single (default) or mixed_delivery when one pack covers multiple contour languages."
+    },
+    "language_scopes": {
+      "type": "array",
+      "description": "Per-language scope/status in mixed runs.",
+      "items": { "$ref": "#/$defs/language_scope" }
     },
     "status": {
       "type": "string",
@@ -140,7 +159,26 @@
         "review_note": { "type": "string" },
         "review_scope": { "type": "string" },
         "reviewed_by": { "type": "string" },
-        "reviewed_at": { "type": "string" }
+        "reviewed_at": { "type": "string" },
+        "language": {
+          "type": "string",
+          "enum": ["go", "python", "javascript"],
+          "description": "Contour language for this finding; set in mixed delivery."
+        }
+      }
+    },
+    "language_scope": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["language", "scope_root"],
+      "properties": {
+        "language": {
+          "type": "string",
+          "enum": ["go", "python", "javascript"]
+        },
+        "scope_root": { "type": "string" },
+        "status": { "type": "string" },
+        "findings": { "type": "integer", "minimum": 0 }
       }
     },
     "fix_snippet": {
